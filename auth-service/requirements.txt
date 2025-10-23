@@ -1,3 +1,13 @@
+# Día 1: Base para conexiones
 psycopg2-binary==2.9.9
 redis==5.0.1
 python-dotenv==1.0.0
+
+# Día 2: Django + Auth
+django==5.0
+djangorestframework==3.15
+djangorestframework-simplejwt==5.3
+gunicorn==22.0.0
+django-cors-headers==4.4.0
+django-redis==5.4.0  # Para CACHES con Redis
+
